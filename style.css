@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+    background: #0f172a;
+}
+
+/* MAPA */
+#map {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    z-index: 1;
+}
+
+/* LOGIN */
+.login-box {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 260px;
+    padding: 15px;
+    z-index: 10;
+    border-radius: 10px;
+}
+
+/* PANEL */
+.top-panel {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 260px;
+    padding: 15px;
+    z-index: 10;
+}
+
+/* INFO */
+.trip-info {
+    position: absolute;
+    bottom: 180px;
+    left: 20px;
+    right: 20px;
+    padding: 15px;
+    z-index: 10;
+}
+
+/* DRIVER */
+.driver-card {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: white;
+    border-radius: 20px 20px 0 0;
+    padding: 20px;
+    text-align: center;
+    z-index: 20;
+    animation: slideUp 0.4s ease;
+}
+
+.driver-card img {
+    border-radius: 50%;
+    width: 80px;
+}
+
+/* CHAT */
+.chat-box {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 40%;
+    background: white;
+    padding: 10px;
+    z-index: 30;
+    overflow-y: auto;
+}
+
+#messages {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+/* SEGURIDAD */
+.security {
+    position: absolute;
+    top: 120px;
+    right: 20px;
+    z-index: 10;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes slideUp {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0); }
+}
